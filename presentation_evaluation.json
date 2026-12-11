@@ -1,0 +1,11 @@
+{
+  "queries": 500,
+  "catalog_products": 9930,
+  "seed": 0,
+  "protocol": "Title-as-query self-retrieval. Every queried product remains in the index.",
+  "recall": {
+    "1": 0.968,
+    "5": 0.994,
+    "10": 0.996
+  }
+}
